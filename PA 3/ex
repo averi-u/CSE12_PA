@@ -1,0 +1,10 @@
+class ex {
+    public static void main(args[] String) {
+        MyLinkedList<Integer> ref = new MyLinkedList<>();
+
+        ref.add(1);
+        ref.add(1);
+
+        ref.getNth(0);
+    }
+}
